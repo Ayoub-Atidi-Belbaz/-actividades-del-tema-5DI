@@ -1,0 +1,542 @@
+[
+  {
+    "id": "V-0001",
+    "fecha": "2026-12-01T11:00:00",
+    "cliente": "Academia Nova",
+    "producto": "Portátil Lenovo IdeaPad 3 15\"",
+    "categoria": "Portátiles",
+    "unidades": 2,
+    "precioUnitario": 453.72
+  },
+  {
+    "id": "V-0002",
+    "fecha": "2026-12-01T11:10:00",
+    "cliente": "Academia Nova",
+    "producto": "Auriculares HyperX Cloud II",
+    "categoria": "Periféricos",
+    "unidades": 7,
+    "precioUnitario": 66.11
+  },
+  {
+    "id": "V-0003",
+    "fecha": "2026-12-02T11:30:00",
+    "cliente": "Ana Martínez",
+    "producto": "Monitor Samsung 27\" QHD",
+    "categoria": "Monitores",
+    "unidades": 3,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0004",
+    "fecha": "2026-12-04T13:00:00",
+    "cliente": "Construcciones Segura SL",
+    "producto": "NAS Synology DS224+",
+    "categoria": "Almacenamiento",
+    "unidades": 3,
+    "precioUnitario": 272.73
+  },
+  {
+    "id": "V-0005",
+    "fecha": "2026-12-04T17:30:00",
+    "cliente": "Ana Martínez",
+    "producto": "Procesador AMD Ryzen 5 7600",
+    "categoria": "Componentes",
+    "unidades": 2,
+    "precioUnitario": 164.46
+  },
+  {
+    "id": "V-0006",
+    "fecha": "2026-12-07T13:05:00",
+    "cliente": "Asesoría Pérez",
+    "producto": "Monitor LG 24\" Full HD IPS",
+    "categoria": "Monitores",
+    "unidades": 10,
+    "precioUnitario": 106.61
+  },
+  {
+    "id": "V-0007",
+    "fecha": "2026-12-09T20:00:00",
+    "cliente": "Asesoría Pérez",
+    "producto": "Tarjeta gráfica RTX 4060",
+    "categoria": "Componentes",
+    "unidades": 1,
+    "precioUnitario": 263.64
+  },
+  {
+    "id": "V-0008",
+    "fecha": "2026-12-11T16:05:00",
+    "cliente": "Javier Ruiz",
+    "producto": "Portátil HP Pavilion 14\"",
+    "categoria": "Portátiles",
+    "unidades": 2,
+    "precioUnitario": 578.43
+  },
+  {
+    "id": "V-0009",
+    "fecha": "2026-12-11T20:20:00",
+    "cliente": "Javier Ruiz",
+    "producto": "Memoria RAM 16 GB DDR4",
+    "categoria": "Componentes",
+    "unidades": 5,
+    "precioUnitario": 35.12
+  },
+  {
+    "id": "V-0010",
+    "fecha": "2026-12-13T14:05:00",
+    "cliente": "Laura Gómez",
+    "producto": "Chromebook Lenovo 11\"",
+    "categoria": "Portátiles",
+    "unidades": 3,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0011",
+    "fecha": "2026-12-13T14:10:00",
+    "cliente": "María López",
+    "producto": "Procesador AMD Ryzen 5 7600",
+    "categoria": "Componentes",
+    "unidades": 3,
+    "precioUnitario": 164.46
+  },
+  {
+    "id": "V-0012",
+    "fecha": "2026-12-14T20:50:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Portátil HP Pavilion 14\"",
+    "categoria": "Portátiles",
+    "unidades": 2,
+    "precioUnitario": 578.43
+  },
+  {
+    "id": "V-0013",
+    "fecha": "2026-12-15T18:15:00",
+    "cliente": "María López",
+    "producto": "Disco externo WD 2 TB",
+    "categoria": "Almacenamiento",
+    "unidades": 9,
+    "precioUnitario": 57.02
+  },
+  {
+    "id": "V-0014",
+    "fecha": "2026-12-16T13:50:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Portátil Lenovo IdeaPad 3 15\"",
+    "categoria": "Portátiles",
+    "unidades": 1,
+    "precioUnitario": 453.72
+  },
+  {
+    "id": "V-0015",
+    "fecha": "2026-12-16T17:00:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Memoria RAM 16 GB DDR4",
+    "categoria": "Componentes",
+    "unidades": 11,
+    "precioUnitario": 35.12
+  },
+  {
+    "id": "V-0016",
+    "fecha": "2026-12-16T19:45:00",
+    "cliente": "Academia Nova",
+    "producto": "Monitor gaming AOC 27\" 165 Hz",
+    "categoria": "Monitores",
+    "unidades": 2,
+    "precioUnitario": 181.74
+  },
+  {
+    "id": "V-0017",
+    "fecha": "2026-12-17T18:15:00",
+    "cliente": "María López",
+    "producto": "Memoria RAM 16 GB DDR4",
+    "categoria": "Componentes",
+    "unidades": 3,
+    "precioUnitario": 35.12
+  },
+  {
+    "id": "V-0018",
+    "fecha": "2026-12-17T19:20:00",
+    "cliente": "Clínica Dental Murcia",
+    "producto": "Tarjeta gráfica RTX 4060",
+    "categoria": "Componentes",
+    "unidades": 2,
+    "precioUnitario": 263.64
+  },
+  {
+    "id": "V-0019",
+    "fecha": "2026-12-20T12:45:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "SSD NVMe 1 TB Samsung 980",
+    "categoria": "Componentes",
+    "unidades": 12,
+    "precioUnitario": 61.98
+  },
+  {
+    "id": "V-0020",
+    "fecha": "2026-12-21T15:40:00",
+    "cliente": "Asesoría Pérez",
+    "producto": "Memoria RAM 16 GB DDR4",
+    "categoria": "Componentes",
+    "unidades": 10,
+    "precioUnitario": 35.12
+  },
+  {
+    "id": "V-0021",
+    "fecha": "2026-12-21T15:50:00",
+    "cliente": "María López",
+    "producto": "Procesador AMD Ryzen 5 7600",
+    "categoria": "Componentes",
+    "unidades": 1,
+    "precioUnitario": 164.46
+  },
+  {
+    "id": "V-0022",
+    "fecha": "2026-12-22T13:30:00",
+    "cliente": "Construcciones Segura SL",
+    "producto": "Monitor Samsung 27\" QHD",
+    "categoria": "Monitores",
+    "unidades": 1,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0023",
+    "fecha": "2026-12-23T11:40:00",
+    "cliente": "Asesoría Pérez",
+    "producto": "Memoria USB 128 GB",
+    "categoria": "Almacenamiento",
+    "unidades": 2,
+    "precioUnitario": 11.57
+  },
+  {
+    "id": "V-0024",
+    "fecha": "2026-12-25T20:40:00",
+    "cliente": "Gestoría Atalaya",
+    "producto": "Monitor Samsung 27\" QHD",
+    "categoria": "Monitores",
+    "unidades": 2,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0025",
+    "fecha": "2026-12-26T12:45:00",
+    "cliente": "Javier Ruiz",
+    "producto": "Auriculares HyperX Cloud II",
+    "categoria": "Periféricos",
+    "unidades": 8,
+    "precioUnitario": 66.11
+  },
+  {
+    "id": "V-0026",
+    "fecha": "2026-12-26T16:10:00",
+    "cliente": "Construcciones Segura SL",
+    "producto": "Monitor Samsung 27\" QHD",
+    "categoria": "Monitores",
+    "unidades": 2,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0027",
+    "fecha": "2026-12-26T20:00:00",
+    "cliente": "Clínica Dental Murcia",
+    "producto": "Monitor Samsung 27\" QHD",
+    "categoria": "Monitores",
+    "unidades": 1,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0028",
+    "fecha": "2026-12-29T12:45:00",
+    "cliente": "María López",
+    "producto": "Webcam Logitech C920",
+    "categoria": "Periféricos",
+    "unidades": 7,
+    "precioUnitario": 57.77
+  },
+  {
+    "id": "V-0029",
+    "fecha": "2026-12-31T23:45:00",
+    "cliente": "Ana Martínez",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 5,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0030",
+    "fecha": "2027-01-01T00:00:00",
+    "cliente": "Academia Nova",
+    "producto": "Memoria USB 128 GB",
+    "categoria": "Almacenamiento",
+    "unidades": 10,
+    "precioUnitario": 11.57
+  },
+  {
+    "id": "V-0031",
+    "fecha": "2027-01-01T10:10:00",
+    "cliente": "Academia Nova",
+    "producto": "Chromebook Lenovo 11\"",
+    "categoria": "Portátiles",
+    "unidades": 1,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0032",
+    "fecha": "2027-01-01T19:50:00",
+    "cliente": "Academia Nova",
+    "producto": "Portátil HP Pavilion 14\"",
+    "categoria": "Portátiles",
+    "unidades": 2,
+    "precioUnitario": 578.43
+  },
+  {
+    "id": "V-0033",
+    "fecha": "2027-01-03T11:45:00",
+    "cliente": "Ana Martínez",
+    "producto": "Memoria RAM 16 GB DDR4",
+    "categoria": "Componentes",
+    "unidades": 3,
+    "precioUnitario": 35.12
+  },
+  {
+    "id": "V-0034",
+    "fecha": "2027-01-04T19:15:00",
+    "cliente": "Construcciones Segura SL",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 3,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0035",
+    "fecha": "2027-01-04T20:00:00",
+    "cliente": "Gestoría Atalaya",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 7,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0036",
+    "fecha": "2027-01-06T19:00:00",
+    "cliente": "Ana Martínez",
+    "producto": "Monitor LG 24\" Full HD IPS",
+    "categoria": "Monitores",
+    "unidades": 4,
+    "precioUnitario": 106.61
+  },
+  {
+    "id": "V-0037",
+    "fecha": "2027-01-07T12:50:00",
+    "cliente": "Ana Martínez",
+    "producto": "NAS Synology DS224+",
+    "categoria": "Almacenamiento",
+    "unidades": 3,
+    "precioUnitario": 272.73
+  },
+  {
+    "id": "V-0038",
+    "fecha": "2027-01-07T18:10:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 5,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0039",
+    "fecha": "2027-01-11T15:05:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 6,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0040",
+    "fecha": "2027-01-12T19:05:00",
+    "cliente": "Laura Gómez",
+    "producto": "Portátil Lenovo IdeaPad 3 15\"",
+    "categoria": "Portátiles",
+    "unidades": 1,
+    "precioUnitario": 453.72
+  },
+  {
+    "id": "V-0041",
+    "fecha": "2027-01-13T09:30:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Teclado mecánico Keychron K2",
+    "categoria": "Periféricos",
+    "unidades": 4,
+    "precioUnitario": 73.55
+  },
+  {
+    "id": "V-0042",
+    "fecha": "2027-01-13T18:50:00",
+    "cliente": "Construcciones Segura SL",
+    "producto": "Memoria RAM 16 GB DDR4",
+    "categoria": "Componentes",
+    "unidades": 7,
+    "precioUnitario": 35.12
+  },
+  {
+    "id": "V-0043",
+    "fecha": "2027-01-14T09:10:00",
+    "cliente": "Centro Cívico Molina",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 9,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0044",
+    "fecha": "2027-01-14T17:10:00",
+    "cliente": "Construcciones Segura SL",
+    "producto": "Chromebook Lenovo 11\"",
+    "categoria": "Portátiles",
+    "unidades": 2,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0045",
+    "fecha": "2027-01-14T20:05:00",
+    "cliente": "Centro Cívico Molina",
+    "producto": "Portátil HP Pavilion 14\"",
+    "categoria": "Portátiles",
+    "unidades": 1,
+    "precioUnitario": 578.43
+  },
+  {
+    "id": "V-0046",
+    "fecha": "2027-01-15T20:20:00",
+    "cliente": "Javier Ruiz",
+    "producto": "SSD NVMe 1 TB Samsung 980",
+    "categoria": "Componentes",
+    "unidades": 6,
+    "precioUnitario": 61.98
+  },
+  {
+    "id": "V-0047",
+    "fecha": "2027-01-16T09:10:00",
+    "cliente": "Asesoría Pérez",
+    "producto": "Portátil Lenovo IdeaPad 3 15\"",
+    "categoria": "Portátiles",
+    "unidades": 3,
+    "precioUnitario": 453.72
+  },
+  {
+    "id": "V-0048",
+    "fecha": "2027-01-18T09:00:00",
+    "cliente": "Laura Gómez",
+    "producto": "Monitor LG 24\" Full HD IPS",
+    "categoria": "Monitores",
+    "unidades": 1,
+    "precioUnitario": 106.61
+  },
+  {
+    "id": "V-0049",
+    "fecha": "2027-01-19T12:20:00",
+    "cliente": "Talleres Hnos. Sánchez",
+    "producto": "Auriculares HyperX Cloud II",
+    "categoria": "Periféricos",
+    "unidades": 12,
+    "precioUnitario": 66.11
+  },
+  {
+    "id": "V-0050",
+    "fecha": "2027-01-21T20:45:00",
+    "cliente": "Centro Cívico Molina",
+    "producto": "Portátil Lenovo IdeaPad 3 15\"",
+    "categoria": "Portátiles",
+    "unidades": 1,
+    "precioUnitario": 453.72
+  },
+  {
+    "id": "V-0051",
+    "fecha": "2027-01-22T16:00:00",
+    "cliente": "Laura Gómez",
+    "producto": "Monitor gaming AOC 27\" 165 Hz",
+    "categoria": "Monitores",
+    "unidades": 1,
+    "precioUnitario": 181.74
+  },
+  {
+    "id": "V-0052",
+    "fecha": "2027-01-23T12:20:00",
+    "cliente": "IES Vega del Segura",
+    "producto": "Procesador AMD Ryzen 5 7600",
+    "categoria": "Componentes",
+    "unidades": 1,
+    "precioUnitario": 164.46
+  },
+  {
+    "id": "V-0053",
+    "fecha": "2027-01-23T15:15:00",
+    "cliente": "María López",
+    "producto": "Ratón inalámbrico Logitech M185",
+    "categoria": "Periféricos",
+    "unidades": 2,
+    "precioUnitario": 12.39
+  },
+  {
+    "id": "V-0054",
+    "fecha": "2027-01-25T11:15:00",
+    "cliente": "Gestoría Atalaya",
+    "producto": "SSD NVMe 1 TB Samsung 980",
+    "categoria": "Componentes",
+    "unidades": 1,
+    "precioUnitario": 61.98
+  },
+  {
+    "id": "V-0055",
+    "fecha": "2027-01-29T20:30:00",
+    "cliente": "Javier Ruiz",
+    "producto": "Procesador AMD Ryzen 5 7600",
+    "categoria": "Componentes",
+    "unidades": 2,
+    "precioUnitario": 164.46
+  },
+  {
+    "id": "V-0056",
+    "fecha": "2027-01-30T18:50:00",
+    "cliente": "Centro Cívico Molina",
+    "producto": "Auriculares HyperX Cloud II",
+    "categoria": "Periféricos",
+    "unidades": 6,
+    "precioUnitario": 66.11
+  },
+  {
+    "id": "V-0057",
+    "fecha": "2027-01-31T13:40:00",
+    "cliente": "Gestoría Atalaya",
+    "producto": "Procesador AMD Ryzen 5 7600",
+    "categoria": "Componentes",
+    "unidades": 1,
+    "precioUnitario": 164.46
+  },
+  {
+    "id": "V-0058",
+    "fecha": "2027-01-31T17:00:00",
+    "cliente": "Ana Martínez",
+    "producto": "Webcam Logitech C920",
+    "categoria": "Periféricos",
+    "unidades": 6,
+    "precioUnitario": 57.77
+  },
+  {
+    "id": "V-0059",
+    "fecha": "2027-01-31T18:30:00",
+    "cliente": "IES Vega del Segura",
+    "producto": "Chromebook Lenovo 11\"",
+    "categoria": "Portátiles",
+    "unidades": 2,
+    "precioUnitario": 205.79
+  },
+  {
+    "id": "V-0060",
+    "fecha": "2027-02-01T09:00:00",
+    "cliente": "Javier Ruiz",
+    "producto": "Monitor LG 24\" Full HD IPS",
+    "categoria": "Monitores",
+    "unidades": 1,
+    "precioUnitario": 106.61
+  }
+]
