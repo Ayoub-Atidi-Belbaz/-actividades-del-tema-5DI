@@ -1,0 +1,31 @@
+name: informes_ut5
+description: "Módulo de informes PDF del proyecto de curso (UT5 Desarrollo de interfaces, 2.º DAM)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Paquetes del enunciado: flutter pub add pdf printing intl
+  pdf: ^3.10.8
+  printing: ^5.12.0
+  # "any" para que pub elija la versión de intl que fija flutter_localizations
+  # en tu versión de Flutter (si no, a veces hay conflicto de versiones).
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/   # Roboto-Regular.ttf y Roboto-Bold.ttf
+    - assets/data/    # ventas.json (actividad 2)

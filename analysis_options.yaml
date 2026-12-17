@@ -1,0 +1,22 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+  errors:
+    # Desde Flutter 3.47 los widgets de Material se publican también en el
+    # paquete material_ui y "package:flutter/material.dart" sale como obsoleto.
+    # Se mantiene flutter/material.dart para que el proyecto compile igual en
+    # versiones anteriores de Flutter (las del aula).
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    prefer_const_constructors: true
